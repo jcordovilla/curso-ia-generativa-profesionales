@@ -3,7 +3,7 @@
 
 > **Bienvenido/a** al curso de IA Generativa para Profesionales. Un programa práctico para profesionales senior que quieren usar la inteligencia artificial con criterio, autonomía y resultados reales.
 
-Este repositorio contiene la edición vigente del curso (revisada en octubre de 2026). La versión 1 original quedó archivada y congelada en [curso-ia-generativa-profesionales-v1](https://github.com/jcordovilla/curso-ia-generativa-profesionales-v1).
+Este repositorio contiene la edición vigente del curso (revisada en octubre de 2026). La versión 1 original quedó archivada.
 
 ## Qué encontrarás aquí
 

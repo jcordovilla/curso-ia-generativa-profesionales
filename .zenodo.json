@@ -1,0 +1,29 @@
+{
+  "upload_type": "lesson",
+  "title": "IA Generativa para Profesionales",
+  "creators": [
+    {
+      "name": "Cordovilla, José",
+      "orcid": "0009-0007-0693-5981"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "language": "spa",
+  "access_right": "open",
+  "description": "<p>Curso gratuito y en abierto de ocho módulos progresivos para profesionales que quieren usar la inteligencia artificial generativa con criterio, autonomía y resultados reales, sin necesidad de programar: desde entender los modelos hasta conectarlos a sus propios documentos y montar un sistema personal.</p><p>Versión web: https://jcordovilla.github.io/curso-ia-generativa-profesionales/</p>",
+  "keywords": [
+    "inteligencia artificial generativa",
+    "formación profesional",
+    "IA aplicada",
+    "productividad",
+    "curso abierto"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jcordovilla.github.io/curso-ia-generativa-profesionales/",
+      "relation": "isVariantFormOf",
+      "resource_type": "lesson",
+      "scheme": "url"
+    }
+  ]
+}
