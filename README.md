@@ -32,6 +32,12 @@ Tu experiencia profesional es el punto de partida; la IA es el nuevo instrumento
 
 ---
 
+## Cómo citar
+
+Cordovilla, J. (2026). *IA Generativa para Profesionales*. Zenodo. https://doi.org/10.5281/zenodo.24753573
+
+Este DOI remite siempre a la versión más reciente. Cada versión tiene además su propio DOI en Zenodo.
+
 ## Autoría y agradecimientos
 
 Este curso ha sido ideado y creado por [**José Cordovilla**](https://www.linkedin.com/in/josecordovilla/), inspirado y enriquecido por las contribuciones del fantástico equipo de **AgentOps** [**GenAI Global**](https://www.linkedin.com/company/gen-ai-global/): [Arturo Cuevas](https://www.linkedin.com/in/arturo-cuevas-gomez/), [Cristian Ursan](https://www.linkedin.com/in/cristianursan/), [Jhen Cano](https://www.linkedin.com/in/jhenaynacano/), [Ralph Eisenhardt](https://www.linkedin.com/in/ralph-eisenhardt-15169a39/) y [Frédérique Lambers](https://www.linkedin.com/in/frederique-lambers/). Su trabajo colaborativo ha sido la base para los casos prácticos y la autoevaluación que nutren este contenido. Gracias por vuestra colaboración y vuestro talante, siempre.
